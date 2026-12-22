@@ -145,6 +145,9 @@
   .method li:first-child{border-top:1px solid var(--line)}
   .method li b{color:var(--txt);font-weight:600}
   .method li .n{font-family:var(--disp);color:var(--accent);font-size:20px;flex:none;min-width:30px}
+  #methode{position:relative;overflow:hidden}
+  #methode::before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(11,11,13,.94) 0%,rgba(11,11,13,.82) 48%,rgba(11,11,13,.6) 100%),url('methode-bg.jpg') center 42%/cover no-repeat}
+  #methode .wrap{position:relative;z-index:1}
 
   /* ATHLETE */
   .athlete{background:var(--bg2)}
@@ -435,7 +438,7 @@
       <div class="card">
         <iframe class="vid" src="https://www.youtube-nocookie.com/embed/qCFyVo41ngc" title="Lou-Eli « Don Man » Makongo — MMA highlight" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         <div class="idx">HIGHLIGHT</div>
-        <h3 data-fr="Lou en action">Lou in action</h3>
+        <h3 data-fr="Don Man en action">Don Man in action</h3>
         <p data-fr="Lou-Eli « Don Man » Makongo en vidéo, dans la cage et à l'entraînement.">Lou-Eli « Don Man » Makongo on video, in the cage and in training.</p>
         <div style="display:flex;gap:22px;flex-wrap:wrap;margin-top:16px">
           <a href="https://youtu.be/qCFyVo41ngc" target="_blank" rel="noopener" style="color:var(--accent);font-weight:600;font-size:14px" data-fr="Vidéo complète →">Full video →</a>
